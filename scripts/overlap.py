@@ -52,4 +52,6 @@ def kind(u):
     return 'company blog/resource'
 k=collections.Counter(kind(u) for q,v in cit.items() for u in (v[1]|v[2]))
 print("source types:", k.most_common())
+kt=collections.Counter(kind(u) for q in cit for u in g[q])
+print("same sorting, web-search top ten:", kt.most_common(), f"company {kt['company blog/resource']}/{sum(kt.values())}")
 json.dump({q:sorted(v[1]|v[2]) for q,v in cit.items()}, open(DATA('cited_union.json'),'w'), indent=1)
