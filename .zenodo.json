@@ -1,6 +1,6 @@
 {
   "title": "What gets cited by AI search: 603 Perplexity citations",
-  "description": "What actually goes with being cited by AI search: 603 Perplexity citations across 30 questions, and 438 pages measured, 276 of them cited. Corrected 27 December 2026: see the README. Includes the data and the scripts. Write-up: https://www.growwithram.in/blog/what-gets-cited-by-ai-search",
+  "description": "What actually goes with being cited by AI search: 603 Perplexity citations across 30 questions, and 438 pages measured, 434 of them compared after leaving out four PDFs. Corrected 27 December 2026: version 1.0.0 had errors in the word count and author results, among others; see the README. Includes the data and the scripts. Write-up: https://www.growwithram.in/blog/what-gets-cited-by-ai-search",
   "upload_type": "dataset",
   "creators": [
     {

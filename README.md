@@ -1,6 +1,9 @@
 # What actually goes with being cited by AI search
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23194290.svg)](https://doi.org/10.5281/zenodo.23194290)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23194289.svg)](https://doi.org/10.5281/zenodo.23194289)
+
+The DOI above always opens the newest version on Zenodo. Version 1.0.0 (October 2026) has the older numbers, before the
+corrections below; use version 1.1.0 or later.
 
 Measured on **19–20 September 2026** by [Ramakrishnan S](https://www.growwithram.in). This
 repository is the working: every citation as collected, the measurement of all 438 pages, and the
